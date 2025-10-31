@@ -8,6 +8,7 @@ public class SumOfArrays {
             sum+=arr[i];
             System.out.println(sum);
 
+            
         }
     }
 }

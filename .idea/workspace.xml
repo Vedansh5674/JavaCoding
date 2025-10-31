@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="55f3f20b-458a-4a60-addd-096360da6890" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/strings/InputsStrings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/Togglechars.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/WhyStrings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/append.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/builtStringsMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/convertInttostrings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/countvowels.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/equals.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/indexof.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/inputsStringBuilder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/interning.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/lowerUppercase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/modifyCharacterInstring.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/plusOperator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/stringBuilderFunctions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/stringBuilderIn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/subStrings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/strings/updateEvenpositions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Arrays/SumOfArrays.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Arrays/SumOfArrays.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PATH_TO_GIT" value="JAVAPROGRAMMINGPW" />
+    <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2wV23isDyNPrmhc0sHpzoCWBy4v" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AlphabetSquare.executor": "Run",
+    "Application.Ap.executor": "Run",
+    "Application.BasicOfLoops.executor": "Run",
+    "Application.Basicsofloops.executor": "Run",
+    "Application.BinaryTriangle.executor": "Run",
+    "Application.CalculatingSimpleInterset.executor": "Run",
+    "Application.CalculatorIfElse.executor": "Run",
+    "Application.CharDataType.executor": "Run",
+    "Application.ClassMarks.executor": "Run",
+    "Application.CompositeNumbers.executor": "Run",
+    "Application.EvennumbersLoops.executor": "Run",
+    "Application.FiveDigitNumber.executor": "Run",
+    "Application.FiveOrThree.executor": "Run",
+    "Application.FloydTriangle.executor": "Run",
+    "Application.GP.executor": "Run",
+    "Application.GreatestOfThree.executor": "Run",
+    "Application.GreatestOfThreeNestedifelse.executor": "Run",
+    "Application.HalfOfGivenInteger.executor": "Run",
+    "Application.HalfOfGivenInterger.executor": "Run",
+    "Application.Hello.executor": "Run",
+    "Application.InitialArrays.executor": "Run",
+    "Application.InputsStrings.executor": "Run",
+    "Application.InsertAndDelete.executor": "Run",
+    "Application.ModulusOperator.executor": "Run",
+    "Application.NumberBridge.executor": "Run",
+    "Application.NumberPyramidPalindrome.executor": "Run",
+    "Application.NumberSpiral.executor": "Run",
+    "Application.NumberSquare.executor": "Run",
+    "Application.NumberTriangle.executor": "Run",
+    "Application.OddNumberTriangle.executor": "Run",
+    "Application.PatternPrinting.FloydTriangle.executor": "Run",
+    "Application.PatternPrinting.OddNumberTriangle.executor": "Run",
+    "Application.Rhombus.executor": "Run",
+    "Application.RollNumber.executor": "Run",
+    "Application.SortingS.executor": "Run",
+    "Application.StarBridge.executor": "Run",
+    "Application.StarCross.executor": "Run",
+    "Application.StarDiamond.executor": "Run",
+    "Application.StarPlus.executor": "Run",
+    "Application.StarPyramid.executor": "Run",
+    "Application.StarRectangle.executor": "Run",
+    "Application.StarSquare.executor": "Run",
+    "Application.StarTriangle.executor": "Run",
+    "Application.StarTriangleFlipped.executor": "Run",
+    "Application.StarTriangleHorizontallyFlipped.executor": "Run",
+    "Application.StarTriangleVerticallyFlippedComposite.executor": "Run",
+    "Application.StudentMarksAnalysis.executor": "Run",
+    "Application.SumOfArrays.executor": "Run",
+    "Application.Tableofn.executor": "Run",
+    "Application.Terary.executor": "Run",
+    "Application.Ternary.executor": "Run",
+    "Application.ThreeDigitNumber.executor": "Run",
+    "Application.ThreeSidesOfTriangles.executor": "Run",
+    "Application.Togglechars.executor": "Run",
+    "Application.Variables.executor": "Run",
+    "Application.WhyStrings.executor": "Run",
+    "Application.absoluteValue.executor": "Run",
+    "Application.append.executor": "Run",
+    "Application.areaOfAcircle.executor": "Run",
+    "Application.arithemeticOperationOnDouble.executor": "Run",
+    "Application.arithemeticOperationOnInt.executor": "Run",
+    "Application.ascii.executor": "Run",
+    "Application.basicSyntax.executor": "Run",
+    "Application.basicsofloops.executor": "Run",
+    "Application.builtStringsMethods.executor": "Run",
+    "Application.convertInttostrings.executor": "Run",
+    "Application.countvowels.executor": "Run",
+    "Application.doubleDataType.executor": "Run",
+    "Application.equalityOperator.executor": "Run",
+    "Application.equals.executor": "Run",
+    "Application.evenOdd.executor": "Run",
+    "Application.indexof.executor": "Run",
+    "Application.inputsStringBuilder.executor": "Run",
+    "Application.intByInt.executor": "Run",
+    "Application.lowerUppercase.executor": "Run",
+    "Application.modifyCharacterInstring.executor": "Run",
+    "Application.outputOfArray.executor": "Run",
+    "Application.plusOperator.executor": "Run",
+    "Application.profitLoss.executor": "Run",
+    "Application.stringBuilderFunctions.executor": "Run",
+    "Application.stringBuilderIn.executor": "Run",
+    "Application.subStrings.executor": "Run",
+    "Application.takinginput.executor": "Run",
+    "Application.takinginputoftwonumbers.executor": "Run",
+    "Application.updateEvenpositions.executor": "Run",
+    "Application.updatingShortcuts.executor": "Run",
+    "Application.updatingVariables.executor": "Run",
+    "Application.volumeOfAsphere.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Dell/IdeaProjects/JAVAPROGRAMMINGPW",
+    "settings.editor.selected.configurable": "project.propVCSSupport.Mappings"
+  },
+  "keyToStringList": {
+    "ChangesTree.GroupingKeys": [
+      "directory",
+      "module",
+      "repository"
+    ]
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.SortingS">
+    <configuration name="InsertAndDelete" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="strings.InsertAndDelete" />
+      <module name="JAVAPROGRAMMINGPW" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="strings.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SortingS" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="strings.SortingS" />
+      <module name="JAVAPROGRAMMINGPW" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="strings.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Togglechars" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="strings.Togglechars" />
+      <module name="JAVAPROGRAMMINGPW" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="strings.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="append" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="strings.append" />
+      <module name="JAVAPROGRAMMINGPW" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="strings.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="inputsStringBuilder" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="strings.inputsStringBuilder" />
+      <module name="JAVAPROGRAMMINGPW" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="strings.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.SortingS" />
+        <item itemvalue="Application.InsertAndDelete" />
+        <item itemvalue="Application.append" />
+        <item itemvalue="Application.Togglechars" />
+        <item itemvalue="Application.inputsStringBuilder" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="55f3f20b-458a-4a60-addd-096360da6890" name="Changes" comment="" />
+      <created>1746112241055</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1746112241055</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="MARK_IGNORED_AS_EXCLUDED" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Conditionals/ThreeDigitNumber.java</url>
+          <line>4</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Conditionals/GreatestOfThreeNestedifelse.java</url>
+          <line>4</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Loops/basicsofloops.java</url>
+          <line>4</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/PatternPrinting/StarRectangle.java</url>
+          <line>4</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/PatternPrinting/StarSquare.java</url>
+          <line>14</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/PatternPrinting/StarRectangle.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/JAVAPROGRAMMINGPW$doubleDataType.ic" NAME="doubleDataType Coverage Results" MODIFIED="1746623810287" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
